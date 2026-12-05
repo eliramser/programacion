@@ -21,6 +21,10 @@ Repositorio con los ejercicios de programación realizados en la asignatura de *
 |---------|-------------|
 | `Gestión Gimnasio` | Ejercicios relacionados con la gestión de un gimnasio |
 | `Operaciones Matematicas` | Ejercicios de operaciones matemáticas |
+| `Explicaciones` | Apuntes y explicaciones de temas |
+| `PracticasTema1` | Prácticas del Tema 1 |
+| `PracticasTema2` | Prácticas del Tema 2 |
+| `PracticasTema3` | Prácticas del Tema 3 |
 
 ## 🛠️ Tecnologías
 
